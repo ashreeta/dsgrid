@@ -18,8 +18,8 @@ defined both at the project and dataset levels. More specifically, there are thr
 dimensions used in dsgrid.
 
 - ``Base Dimension``: Base Dimensions are the core dimensions of a project. They define the
-  project's dimension expectations. All datasets must adhere to the projet's base dimension
-  definition or provide an appropriate :ref:`dimension_mapping_overview` to the base dimension.
+  project's dimension expectations. All datasets must adhere to the project's base dimension
+  definition or provide an appropriate :doc:`dimension mapping </explanations/components/dimension_mappings>` to the base dimension.
 - ``Supplemental Dimension``: These are supplemental dimensions defined by the project to support
   different queries and data aggregations or disaggregations.
 

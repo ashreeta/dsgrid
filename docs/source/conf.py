@@ -48,6 +48,7 @@ extensions = [
     "sphinx_click",
     "sphinxcontrib.autodoc_pydantic",
     "sphinx_tabs.tabs",
+    "sphinx_design",
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -111,5 +112,5 @@ copybutton_copy_empty_lines = False
 autodoc_pydantic_model_show_json = False
 autodoc_pydantic_model_show_config_member = False
 autodoc_pydantic_model_show_config_summary = False
-autodoc_pydantic_model_erdantic_figure = True
+autodoc_pydantic_model_erdantic_figure = False
 autodoc_pydantic_model_erdantic_figure_collapsed = False
